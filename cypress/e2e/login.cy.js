@@ -5,7 +5,7 @@ describe('login', () => {
     cy.screenshot('apos-visitar-pagina')
   })
 
-  it.only('Login com dados válidos deve permitir entrdada no sistema', () => {
+  it('Login com dados válidos deve permitir entrdada no sistema', () => {
     
     // Act
     cy.get('#username').click().type('julio.lima')
